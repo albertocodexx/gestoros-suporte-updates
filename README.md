@@ -1,2 +1,2 @@
-# sistemaos-suporte-updates
-Atualizações do SistemaOS Suporte (Windows e Android). Só instaladores; o código não fica aqui.
+# GestorOS Suporte
+Atualizações do GestorOS Suporte (antes SistemaOS Suporte) (Windows e Android). Só instaladores; o código não fica aqui.
